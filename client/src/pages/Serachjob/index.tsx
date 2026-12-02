@@ -64,7 +64,10 @@ const SearchJobs = () => {
         {/* Hero Section */}
         <div className="bg-gradient-to-br from-deepGreen to-mediumGreen py-12 sm:py-16">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 text-center">
-            <div className="inline-flex items-center gap-2 bg-white/20 text-white px-4 py-2 rounded-full text-sm font-SecondFont font-medium mb-4">
+            <div
+              className="inline-flex items-center gap-2 bg-white/20 text-white px-4 py-2 rounded-full text-sm font-SecondFont font-medium mb-4 notranslate"
+              translate="no"
+            >
               <Briefcase size={16} />
               {total} vaga{total !== 1 ? "s" : ""} encontrada{total !== 1 ? "s" : ""}
             </div>

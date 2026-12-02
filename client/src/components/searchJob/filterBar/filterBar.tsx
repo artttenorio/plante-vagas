@@ -65,7 +65,8 @@ const FilterBar = ({
             </div>
             <button
               type="submit"
-              className="flex items-center justify-center gap-2 bg-deepGreen text-white px-8 py-4
+              translate="no"
+              className="notranslate flex items-center justify-center gap-2 bg-deepGreen text-white px-8 py-4
                              rounded-xl font-SecondFont font-semibold hover:bg-mediumGreen
                              transition-all duration-300 hover:shadow-lg hover:shadow-deepGreen/20"
             >

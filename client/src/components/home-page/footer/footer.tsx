@@ -7,7 +7,7 @@ const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   const quickLinks = [
-    { label: "Home", path: "/home" },
+    { label: "Início", path: "/home" },
     { label: "Sobre o Agro", path: "#sobre" },
     { label: "Serviços", path: "#servico" },
     { label: "Vagas", path: "/pesquisa-de-vagas" },
