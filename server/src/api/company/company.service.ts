@@ -98,7 +98,11 @@ export class CompanyService {
         websiteUrl: true,
         Address: { select: { city: true, state: true } },
         vagas: {
-          where: { status: 'aberta' },
+          // BUG: faltava excluir soft-deleted (deletedAt) aqui — vaga
+          // excluida continuava "aberta" no banco (excluir so marca
+          // deletedAt, nao muda status) e aparecia pro candidato na pagina
+          // publica da empresa.
+          where: { status: 'aberta', deletedAt: null },
           select: {
             id: true,
             nome: true,
