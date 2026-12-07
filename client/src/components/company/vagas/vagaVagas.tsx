@@ -122,7 +122,7 @@ const VagaVagas = ({ vaga, onExcluida }: { vaga: Vaga; onExcluida?: (id: number)
           </div>
         </div>
 
-        <div className="flex flex-wrap justify-center md:justify-start gap-2 mb-4">
+        <div className="flex flex-wrap justify-center md:justify-start gap-2 mb-4 min-h-[2.25rem]">
           <span className="inline-flex items-center gap-1.5 bg-paleGreen text-deepGreen px-3 py-1.5 rounded-full text-xs font-SecondFont font-medium">
             <Briefcase size={14} />
             {vaga.cargo}
@@ -142,7 +142,9 @@ const VagaVagas = ({ vaga, onExcluida }: { vaga: Vaga; onExcluida?: (id: number)
           ))}
         </div>
 
-        <p className="text-gray-600 text-sm font-SecondFont leading-relaxed line-clamp-2 break-words">
+        {/* min-h reserva o espaço de 2 linhas: vaga com descricao curta nao
+            pode deixar o card mais baixo que as outras da lista. */}
+        <p className="text-gray-600 text-sm font-SecondFont leading-relaxed line-clamp-2 break-words min-h-[2.5rem]">
           {vaga.descricao}
         </p>
       </div>
